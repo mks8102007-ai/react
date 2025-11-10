@@ -1,0 +1,13 @@
+button {
+  margin: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+h2 {
+  color: blue;
+}
+
+p {
+  font-size: 18px;
+}
